@@ -1,0 +1,9 @@
+{
+  "buildCommand": "yarn expo export -p web",
+  "outputDirectory": "dist",
+  "installCommand": "yarn install",
+  "framework": null,
+  "rewrites": [
+    { "source": "/:path*", "destination": "/" }
+  ]
+}
