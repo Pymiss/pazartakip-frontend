@@ -1,5 +1,5 @@
 {
-  "buildCommand": "yarn expo export -p web",
+  "buildCommand": "EXPO_ROUTER_APP_ROOT=./App yarn expo export -p web",
   "outputDirectory": "dist",
   "installCommand": "yarn install",
   "framework": null,
